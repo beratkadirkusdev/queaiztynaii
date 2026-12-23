@@ -1,5 +1,6 @@
 {
-  "name": "quee-by-quezityn",
+// wrangler.jsonc
+"name": "kuezitynai",
   "compatibility_date": "2026-01-01",
   "assets": {
     "directory": "dist",
