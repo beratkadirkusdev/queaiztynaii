@@ -1,0 +1,1 @@
+import{u as e,j as s}from"./index-DuztFvRE.js";import{L as l}from"./LegalDocumentLayout-C_W2fKFb.js";function a(){const{t}=e();return s.jsx(l,{title:t.legal.termsTitle,subtitle:t.legal.termsSubtitle,sections:t.legal.termsSections})}export{a as default};
